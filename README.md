@@ -22,8 +22,8 @@ Desenvolver habilidades práticas voltadas para a atuação como Analista de Cib
 | Nº | Laboratório | Status |
 |---|---|---|
 | 01 | Uma treta no rap: uma introdução às investigações de segurança | ✅ Concluído |
-| 02 | Como jogar KC7 | ⏳ A realizar |
-| 03 | CloutHaus: As redes sociais levam a compromissos | ⏳ A realizar |
+| 02 | Como jogar KC7 | ✅ Concluída |
+| 03 | CloutHaus: As redes sociais levam a compromissos | ✅ Concluída |
 | 04 | Um escândalo em Valdoria: um mistério político | ⏳ A realizar |
 | 05 | Fundamentos do VirusTotal | ⏳ A realizar |
 | 06 | KQL 101: Uma introdução à linguagem de consulta Kusto | ⏳ A realizar |
