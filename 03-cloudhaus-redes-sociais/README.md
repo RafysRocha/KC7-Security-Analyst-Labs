@@ -45,7 +45,7 @@ A divulgação pública de informações de contato pode facilitar campanhas de 
 
 ## 🎣 Evidência 02 - Identificação de Indicadores de Phishing
 
-![Análise de Phishing](imagens/cloudhaus02.png)
+![Análise de Phishing](cloudhaus02.png)
 
 Durante a investigação foram analisadas mensagens recebidas pela influenciadora.
 
@@ -64,7 +64,7 @@ A análise demonstrou a importância de avaliar cuidadosamente mensagens recebid
 
 ## 📊 Evidência 03 - Investigação com KQL
 
-![Consulta KQL](imagens/cloudhaus03.png)
+![Consulta KQL](cloudhaus03.png)
 
 ### Consulta utilizada
 
@@ -94,7 +94,7 @@ Correlacionar informações públicas com registros internos para auxiliar na in
 
 ## 🔐 Evidência 04 - Verificação de Autenticação Multifator
 
-imagens/cloudhaus04.png
+![MFA](cloudhaus04.png)
 
 Durante a investigação foi identificado o perfil corporativo da influenciadora Afomiya Storm na organização CloutHaus.
 
@@ -120,7 +120,7 @@ A autenticação multifator (MFA) é uma das principais defesas contra compromet
 
 ## 📧 Evidência 05 - Investigação de E-mail Suspeito
 
-imagens/cloudhaus05.png
+![Phishing](cloudhaus05.png)
 
 Foi realizada uma busca pelos e-mails relacionados a uma suposta parceria comercial enviada à influenciadora.
 
@@ -139,8 +139,9 @@ Foram localizadas mensagens relacionadas à proposta de parceria.
 
 ### Observações
 
-- O e-mail aparentava legitimidade.
-- O assunto explorava uma oportunidade atrativa.
+- O e-mail apare
+- ntava legitimidade.
+- assunto explorava uma oportunidade atrativa.
 - Existiam indícios de tentativa de phishing direcionado (spear phishing).
 
 ### Conceito Aplicado
@@ -151,7 +152,7 @@ Spear Phishing: técnica em que o atacante personaliza mensagens para aumentar a
 
 ## 🌍 Evidência 06 - Análise de Domínio Suspeito
 
-imagens/cloudhaus06.png
+ ![Domínio identificado](cloudhaus06.png)
 
 Após identificar que a vítima acessou um link suspeito, foi iniciada uma investigação utilizando registros Passive DNS.
 
@@ -195,7 +196,7 @@ A análise de Passive DNS permite:
 
 ## 🕵️ Evidência 07 - Reconhecimento e Coleta de Informações (OSINT)
 
-imagens/cloudhaus07.png
+![OSINT](cloudhaus07.png)
 
 Durante a investigação foram analisados registros de atividade web para identificar possíveis buscas realizadas pelo atacante.
 
