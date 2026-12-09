@@ -26,7 +26,7 @@ Durante o laboratório, foi necessário analisar informações públicas, identi
 
 ## 🔎 Evidência 01 - Coleta de Informações Públicas
 
-![Perfil Investigado](imagens/cloudhaus01.png)
+![Coleta de informações públicas](cloudhaus01.png)
 
 Foi analisado o perfil público da influenciadora Afomiya Storm.
 
