@@ -21,7 +21,7 @@ Desenvolver habilidades práticas voltadas para a atuação como Analista de Cib
 
 | Nº | Laboratório | Status |
 |---|---|---|
-| 01 | Uma treta no rap: uma introdução às investigações de segurança | ✅ Concluído |
+| 01 | Uma treta no rap: uma introdução às investigações de segurança | ✅ Concluída |
 | 02 | Como jogar KC7 | ✅ Concluída |
 | 03 | CloutHaus: As redes sociais levam a compromissos | ✅ Concluída |
 | 04 | Um escândalo em Valdoria: um mistério político | ⏳ A realizar |
